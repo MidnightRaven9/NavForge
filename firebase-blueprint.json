@@ -1,0 +1,28 @@
+{
+  "entities": {
+    "user": {
+      "title": "User",
+      "description": "User profile",
+      "properties": {
+        "uid": { "type": "string", "description": "User ID" },
+        "displayName": { "type": "string", "description": "Display Name" },
+        "email": { "type": "string", "description": "User Email" },
+        "photoURL": { "type": "string", "description": "Avatar URL" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Account created timestamp" }
+      },
+      "required": ["uid", "email"]
+    },
+    "preset": {
+      "title": "Preset",
+      "description": "Saved theme preset configuration",
+      "properties": {
+        "id": { "type": "string", "description": "Preset ID" },
+        "userId": { "type": "string", "description": "Owner User ID" },
+        "name": { "type": "string", "description": "Preset Name" },
+        "config": { "type": "object", "description": "Theme configuration" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Created timestamp" }
+      },
+      "required": ["userId", "name", "config"]
+    }
+  }
+}

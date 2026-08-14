@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-syne {
+    font-family: 'Syne', sans-serif;
+  }
+  .font-mono-code {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+:root {
+  --bg: #0a0a0c;
+  --ink: #e0e0e6;
+  --accent: #bc13fe;
+  --accent-alt: #2effff;
+  --surface: #141417;
+  --ink-faint: rgba(224, 224, 230, 0.1);
+}
+
+.scanline {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(to bottom, transparent 50%, rgba(188, 19, 254, 0.02) 50%);
+  background-size: 100% 4px;
+  pointer-events: none;
+  z-index: 100;
+}
+
+.clip-corner {
+  clip-path: polygon(0 0, 100% 0, 100% 75%, 85% 100%, 0 100%);
+}
+
+.cyber-glow-purple {
+  box-shadow: 0 0 20px rgba(188, 19, 254, 0.25);
+}
+
+.cyber-glow-cyan {
+  box-shadow: 0 0 20px rgba(46, 255, 255, 0.25);
+}
+
+/* Custom Purple Theme Scrollbars for all scrollable containers */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #bc13fe #120d22;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0d0918;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #a855f7 0%, #bc13fe 100%);
+  border-radius: 9999px;
+  border: 1.5px solid #0d0918;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #c084fc 0%, #d8b4fe 100%);
+  box-shadow: 0 0 10px rgba(188, 19, 254, 0.6);
+}
+
+::-webkit-scrollbar-corner {
+  background: #0d0918;
+}
+
+::-webkit-scrollbar-button {
+  width: 0;
+  height: 0;
+  display: none;
+}
+
+/* Base Mobile Styles First (Mobile-First Design) */
+.studio-container {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+}
+
+/* Tablet Screens */
+@media (min-width: 768px) {
+  .studio-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Desktop Screens */
+@media (min-width: 1024px) {
+  .studio-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+

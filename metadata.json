@@ -1,0 +1,6 @@
+{
+  "name": "NavForge — Navigation Icon Studio",
+  "description": "Design custom Android-style 4-button navigation icons with live interactive phone preview, AI theme generation, vector exports, and prompt block generators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
